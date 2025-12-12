@@ -1,0 +1,16 @@
+state={
+	id=198
+	name="STATE_198"
+	provinces={
+		6455 9423 
+	}
+	
+	history={
+		owner = MOL
+	}
+	
+	manpower=1893391
+	buildings_max_level_factor=1.000
+	state_category=large_town
+	local_supplies=0.000
+}

@@ -1,0 +1,16 @@
+state={
+	id=892
+	name="STATE_892"
+	provinces={
+		4735 8138 8202 12391 12985 
+	}
+	
+	history={
+		owner = SAR
+	}
+	
+	manpower=960000
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+	local_supplies=0.000
+}

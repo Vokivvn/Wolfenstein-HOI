@@ -1,0 +1,19 @@
+state={
+	id=371
+	name="STATE_371"
+	resources={
+		oil=44.000
+	}
+	provinces={
+		1453 4507 4535 7524 7552 12398 
+	}
+	
+	history={
+		owner = LOU
+	}
+	
+	manpower=2101592
+	buildings_max_level_factor=1.000
+	state_category=city
+	local_supplies=0.000
+}

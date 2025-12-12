@@ -1,0 +1,16 @@
+state={
+	id=755
+	name="STATE_755"
+	provinces={
+		2053 8018 10750 10796 12846 13146 
+	}
+	
+	history={
+		owner = QIN
+	}
+	
+	manpower=1000000
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+	local_supplies=0.000
+}

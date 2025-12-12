@@ -1,0 +1,16 @@
+characters = {
+	GER_adolf_hitler = {
+		name = "Adolf Hitler" 
+		portraits = {
+			civilian = {
+				large = GFX_adolfffff
+			}
+		}
+		country_leader = {
+			ideology = national_socialism_subtype
+			expire = "1950.1.1.1"
+			id = -1
+		}
+	}
+}
+	

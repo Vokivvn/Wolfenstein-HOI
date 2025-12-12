@@ -1,0 +1,128 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_adolfffff"
+		texturefile = "gfx/leaders/GER/Portrait_GER_adolfffff.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_manos_konstas"
+		texturefile = "gfx/leaders/GRE/Portrait_GRE_Manos_Konstas.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_jean_castrillo"
+		texturefile = "gfx/leaders/FRA/Portrait_Jean_Castrillo.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_johann_thiessen"
+		texturefile = "gfx/leaders/MCW/Portrait_MCW_Johann_Thießen.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Erwin_Kemna"
+		texturefile = "gfx/leaders/OST/Portrait_OST_Erwin_Kemna.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_ronan_le_gall"
+		texturefile = "gfx/leaders/BRI/Portrait_BRI_Ronan_Le_Gall.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_jan_kopunek"
+		texturefile = "gfx/leaders/SLO/Portrait_SLO_Jan_Kopunek.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_pino_rauti"
+		texturefile = "gfx/leaders/ITA/Portrait_ITA_Pino_Rauti.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_ali_abdullah_ayyoub"
+		texturefile = "gfx/leaders/SYR/Portrait_SYR_Ali_Abdullah_Ayyoub.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_nouri_al_maliki"
+		texturefile = "gfx/leaders/IRQ/Portrait_IRQ_Nouri_Al_Maliki.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_gustavo_morales"
+		texturefile = "gfx/leaders/CUB/Portrait_CUB_Gustavo_Morales.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_william_luther_pierce"
+		texturefile = "gfx/leaders/DIX/Portrait_DIX_William_Luther_Pierce.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_jeff_schoep"
+		texturefile = "gfx/leaders/NEE/Portrait_NEE_Jeff_Schoep.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_adnan_abu_walid_al_sahrawi"
+		texturefile = "gfx/leaders/ISA/Portrait_ISA_adnan_abu_walid_al_sahrawi.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_rocky_shuayda"
+		texturefile = "gfx/leaders/NGE/Portrait_NGE_Rocky_Suhayda.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Isaac_Humala"
+		texturefile = "gfx/leaders/PRU/Portrait_PRU_Isaac_Humala.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_anita_bose_pfaff"
+		texturefile = "gfx/leaders/RAJ/Portrait_RAJ_Anita_Bose_Pfaff.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Merril_Jessop"
+		texturefile = "gfx/leaders/UTA/Portrait_UTA_Merril_Jessop.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Jose_Lazaro_Ibanez"
+		texturefile = "gfx/leaders/SPR/Portrait_SPR_Jose_Lazaro_Ibanez.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Jason_Adams_Tonis"
+		texturefile = "gfx/leaders/PAC/Portrait_PAC_Jason_Adams_Tonis.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Harald_Neubauer"
+		texturefile = "gfx/leaders/KAU/Portrait_KAU_Harald_Neubauer.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Horst_Mahler"
+		texturefile = "gfx/leaders/GGN/Portrait_GGN_Horst_Mahler.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Andreas_Bilezkyj"
+		texturefile = "gfx/leaders/UKR/Portrait_UKR_Andreas_Bilezkyj.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Harald_Kujat"
+		texturefile = "gfx/leaders/ZAR/Portrait_ZAR_Harald_Kujat.png"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_Nikolay_Skorodumov"
+		texturefile = "gfx/leaders/WSI/Portrait_WSI_Nikolay_Skorodumov.png"
+	}
+	
+}

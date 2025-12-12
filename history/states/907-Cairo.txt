@@ -1,0 +1,16 @@
+state={
+	id=907
+	name="STATE_907"
+	provinces={
+		992 1068 1080 3996 4055 4143 7011 7030 7117 7144 7188 9957 10005 10031 10126 12004 
+	}
+	
+	history={
+		owner = EGY
+	}
+	
+	manpower=6454865
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

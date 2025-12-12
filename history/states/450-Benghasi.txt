@@ -1,0 +1,16 @@
+state={
+	id=450
+	name="STATE_450"
+	provinces={
+		4120 10123 11954 
+	}
+	
+	history={
+		owner = EGY
+	}
+	
+	manpower=82535
+	buildings_max_level_factor=1.000
+	state_category=wasteland
+	local_supplies=0.000
+}

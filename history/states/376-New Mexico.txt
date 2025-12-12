@@ -1,0 +1,20 @@
+state={
+	id=376
+	name="STATE_376"
+	resources={
+		oil=14.000
+		aluminium=30.000
+	}
+	provinces={
+		1972 2102 3867 3883 4975 5038 5044 8070 8115 10642 10645 10740 10867 10894 10914 12552 12684 12720 12791 
+	}
+	
+	history={
+		owner = TEX
+	}
+	
+	manpower=423316
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

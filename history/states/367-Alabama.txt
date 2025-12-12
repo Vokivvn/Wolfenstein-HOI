@@ -1,0 +1,16 @@
+state={
+	id=367
+	name="STATE_367"
+	provinces={
+		492 860 968 1587 4594 4622 4756 5059 7422 7480 7640 10192 10520 11509 11942 12735 12803 
+	}
+	
+	history={
+		owner = CSA
+	}
+	
+	manpower=2646247
+	buildings_max_level_factor=1.000
+	state_category=city
+	local_supplies=0.000
+}

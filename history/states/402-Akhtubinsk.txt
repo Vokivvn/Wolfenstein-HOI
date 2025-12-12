@@ -1,0 +1,19 @@
+state={
+	id=402
+	name="STATE_402"
+	resources={
+		chromium=15.000
+	}
+	provinces={
+		1220 1247 1314 1371 1429 4215 4227 4254 4261 4294 4303 4376 4394 4411 7281 7313 7337 7341 7370 7410 10131 10164 10196 10224 10253 10264 12108 12179 12227 12235 12254 12294 
+	}
+	
+	history={
+		owner = TKS
+	}
+	
+	manpower=282245
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

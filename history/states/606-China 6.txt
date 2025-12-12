@@ -1,0 +1,19 @@
+state={
+	id=606
+	name="STATE_606"
+	resources={
+		steel=11.000
+	}
+	provinces={
+		1083 1146 4079 4158 4203 7035 7085 7094 7222 9937 10008 10017 10040 10064 10079 10434 11916 11994 12036 12061 
+	}
+	
+	history={
+		owner = CHI
+	}
+	
+	manpower=18265400
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=2.000
+}

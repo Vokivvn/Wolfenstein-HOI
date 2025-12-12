@@ -1,0 +1,256 @@
+﻿capital = 64 # Berlin/Brandeburg
+
+oob = "GER_2010"
+
+set_politics = {
+	ruling_party = national_socialism
+	last_election = "1936.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	fascism = 5
+	national_socialism = 95
+}
+
+recruit_character = GER_adolf_hitler
+
+create_faction = neuordnung
+add_to_faction = GER
+add_to_faction = FRA
+add_to_faction = ENG
+add_to_faction = HUN
+add_to_faction = ROM
+add_to_faction = BUL
+add_to_faction = SER
+add_to_faction = IRE
+add_to_faction = WSI
+add_to_faction = KRS
+add_to_faction = EVN
+add_to_faction = KAZ
+add_to_faction = UZB
+add_to_faction = KYR
+add_to_faction = TAJ
+add_to_faction = TMS
+add_to_faction = KHI
+add_to_faction = SZO
+add_to_faction = ICE
+add_to_faction = GRN
+add_to_faction = TKS
+add_to_faction = KRK
+add_to_faction = AKT
+add_to_faction = FRG
+add_to_faction = FIN
+
+set_autonomy = {
+	target = GGN
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = OST
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = BRG
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = BEL
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = HOL
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = UKR
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = MCW
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = KAU
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = UKR
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = NOR
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = BNT
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+
+set_autonomy = {
+	target = BRI
+	autonomous_state = autonomy_reichsprotectorate
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = SLO
+	autonomous_state = autonomy_reichsprotectorate
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = ZAR
+	autonomous_state = autonomy_reichsprotectorate
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = SER
+	autonomous_state = autonomy_reichsprotectorate
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = CRO
+	autonomous_state = autonomy_reichsprotectorate
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = ALB
+	autonomous_state = autonomy_reichsprotectorate
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = GRE
+	autonomous_state = autonomy_reichsprotectorate
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = DIX
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = FLR
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = MRY
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = LOU
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = STL
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = CSA
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = NEE
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = NGE
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = KAN
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = QUE
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = CAF
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = DEN
+	autonomous_state = autonomy_reichsprotectorate
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = MOL
+	autonomous_state = autonomy_reichsprotectorate
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = LBV
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = SWE
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = DON
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+
+set_autonomy = {
+	target = CRI
+	autonomous_state = autonomy_reichskommissariat
+	freedom_level = 0.2
+}
+

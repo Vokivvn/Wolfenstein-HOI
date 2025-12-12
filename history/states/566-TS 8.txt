@@ -1,0 +1,15 @@
+state={
+	id=566
+	name="STATE_566"
+	resources={
+		steel=20.000
+		aluminium=7.000
+	}
+	provinces={
+		1707 1727 1810 1829 4797 4815 7769 7838 7902 10524 10543 10549 10562 10596 10661 10664 12525 12540 12647 
+	}
+	manpower=755237
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

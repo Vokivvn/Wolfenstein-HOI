@@ -1,0 +1,19 @@
+state={
+	id=845
+	name="STATE_845"
+	resources={
+		aluminium=18.000
+	}
+	provinces={
+		6666 6683 9622 13124 
+	}
+	
+	history={
+		owner = BRG
+	}
+	
+	manpower=2067296
+	buildings_max_level_factor=1.000
+	state_category=large_town
+	local_supplies=0.000
+}

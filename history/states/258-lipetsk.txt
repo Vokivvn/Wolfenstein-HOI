@@ -1,0 +1,16 @@
+state={
+	id=258
+	name="STATE_258"
+	provinces={
+		6230 6398 9245 9273 9312 9339 9367 9394 11296 11323 11351 11381 
+	}
+	
+	history={
+		owner = MCW
+	}
+	
+	manpower=1282096
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

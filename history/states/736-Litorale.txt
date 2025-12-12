@@ -1,0 +1,16 @@
+state={
+	id=736
+	name="STATE_736"
+	provinces={
+		599 628 3657 6626 6656 9613 11595 
+	}
+	
+	history={
+		owner = GER
+	}
+	
+	manpower=1038159
+	buildings_max_level_factor=1.000
+	state_category=city
+	local_supplies=0.000
+}

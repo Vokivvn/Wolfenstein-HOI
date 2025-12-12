@@ -1,0 +1,16 @@
+state={
+	id=260
+	name="STATE_260"
+	provinces={
+		313 340 413 437 471 510 3318 3469 3504 3527 3566 3567 6317 6341 6369 6428 6477 6494 6553 6587 6591 9422 9448 9529 9552 11396 11408 11412 11436 11475 11540 
+	}
+	
+	history={
+		owner = UKR
+	}
+	
+	manpower=2567983
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=9.000
+}

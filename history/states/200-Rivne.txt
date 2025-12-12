@@ -1,0 +1,16 @@
+state={
+	id=200
+	name="STATE_200"
+	provinces={
+		588 3767 6596 9729 11700 
+	}
+	
+	history={
+		owner = CRI
+	}
+	
+	manpower=1294082
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

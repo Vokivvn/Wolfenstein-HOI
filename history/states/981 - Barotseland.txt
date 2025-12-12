@@ -1,0 +1,20 @@
+state={
+	id=981
+	name="STATE_981"
+	resources={
+		chromium=16.000
+		tungsten=4.000
+	}
+	provinces={
+		697 10538 
+	}
+	
+	history={
+		owner = SAR
+	}
+	
+	manpower=690043
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

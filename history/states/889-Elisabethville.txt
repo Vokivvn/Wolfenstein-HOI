@@ -1,0 +1,14 @@
+state={
+	id=889
+	name="STATE_889"
+	resources={
+		tungsten=2.000
+	}
+	provinces={
+		191 1817 1846 4515 10594 12907 13173 
+	}
+	manpower=708190
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+	local_supplies=0.000
+}

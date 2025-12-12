@@ -1,0 +1,16 @@
+state={
+	id=576
+	name="STATE_576"
+	provinces={
+		1697 1741 1837 4687 4703 4743 4785 4831 4842 7707 7805 7863 10544 10628 10631 10635 10688 12555 12615 12655 12681 
+	}
+	
+	history={
+		owner = SZO
+	}
+	
+	manpower=117195
+	buildings_max_level_factor=1.000
+	state_category=wasteland
+	local_supplies=5.000
+}

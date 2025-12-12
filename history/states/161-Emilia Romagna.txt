@@ -1,0 +1,19 @@
+state={
+	id=161
+	name="STATE_161"
+	resources={
+		aluminium=9.000
+	}
+	provinces={
+		782 3773 3976 6606 6790 6793 6973 6985 9752 
+	}
+	
+	history={
+		owner = LBV
+	}
+	
+	manpower=3202401
+	buildings_max_level_factor=1.000
+	state_category=large_city
+	local_supplies=0.000
+}
